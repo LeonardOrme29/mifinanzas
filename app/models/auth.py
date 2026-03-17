@@ -10,3 +10,12 @@ class AuthResponse(BaseModel):
     uid: str
     email: str
     token: str
+    refreshToken: str
+
+
+class RefreshTokenRequest(BaseModel):
+    refreshToken: str
+
+
+class RefreshTokenResponse(BaseModel):
+    token: str
